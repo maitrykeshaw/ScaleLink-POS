@@ -1,0 +1,6 @@
+{
+  "name": "ScaleLink POS",
+  "description": "Multi-mode digital weighing scale signal simulator for Android POS testing over USB Serial (OTG), Bluetooth SPP & HID Keyboard, and Wi-Fi TCP/UDP, with a built-in Receiver & Echo test console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

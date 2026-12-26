@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">ScaleLink POS</string>
+
+    <!-- Navigation -->
+    <string name="nav_scale">Scale</string>
+    <string name="nav_connect">Connect</string>
+    <string name="nav_protocol">Protocol</string>
+    <string name="nav_test_log">Test &amp; Log</string>
+
+    <!-- Common -->
+    <string name="connected">Connected</string>
+    <string name="connecting">Connecting…</string>
+    <string name="listening">Listening</string>
+    <string name="disconnected">Offline</string>
+    <string name="error">Error</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="refresh">Refresh</string>
+    <string name="copy">Copy</string>
+    <string name="clear">Clear</string>
+    <string name="send">Send</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="open_bluetooth_settings">Bluetooth Settings</string>
+
+    <!-- Transports -->
+    <string name="transport_usb">USB</string>
+    <string name="transport_bt_spp">BT SPP</string>
+    <string name="transport_bt_hid">BT HID</string>
+    <string name="transport_wifi">Wi-Fi</string>
+
+    <!-- Scale Screen -->
+    <string name="stable">STABLE</string>
+    <string name="unstable">UNSTABLE</string>
+    <string name="hold">HOLD</string>
+    <string name="gross">GROSS</string>
+    <string name="net">NET</string>
+    <string name="zero">ZERO</string>
+    <string name="tare">TARE</string>
+    <string name="send_weight">SEND WEIGHT</string>
+    <string name="start_stream">START STREAM</string>
+    <string name="stop_stream">STOP STREAM</string>
+    <string name="auto_reply_armed">AUTO-REPLY ON POLL</string>
+    <string name="packet_preview">PACKET</string>
+
+    <!-- Connect Screen -->
+    <string name="usb_title">USB Serial (OTG)</string>
+    <string name="usb_empty_title">No USB Serial Device</string>
+    <string name="usb_empty_hint">Plug a USB-to-RS232 / TTL adapter (CH340, CP2102, FTDI, PL2303, or CDC) via OTG cable and tap Refresh.</string>
+    <string name="bt_spp_title">Bluetooth Classic (SPP)</string>
+    <string name="bt_hid_title">Bluetooth HID Keyboard</string>
+    <string name="bt_permission_needed">Bluetooth permission is required to list paired devices and connect to your POS.</string>
+    <string name="bt_disabled">Bluetooth is turned off. Enable Bluetooth on this device to continue.</string>
+    <string name="bt_empty_paired">No paired Bluetooth devices found. Pair your Android POS in Bluetooth Settings first.</string>
+    <string name="bt_hid_unsupported">Bluetooth HID Device mode requires Android 9 (API 28) or higher.</string>
+    <string name="wifi_title">Wi-Fi / LAN Socket</string>
+
+    <!-- Test & Log Screen -->
+    <string name="receiver_title">Live Receiver Monitor</string>
+    <string name="echo_mode_title">Echo Test Mode</string>
+    <string name="echo_mode_desc">Automatically mirror every received packet back to the sender for end-to-end testing.</string>
+    <string name="console_empty">No packets yet. Connect a transport and send a weight signal or wait for incoming POS data.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_theme_toggle">Toggle theme</string>
+    <string name="cd_copy_ip">Copy IP address</string>
+    <string name="cd_copy_logs">Copy logs</string>
+    <string name="cd_clear_logs">Clear logs</string>
+    <string name="cd_refresh_devices">Refresh devices</string>
+    <string name="cd_send_raw">Send raw packet</string>
+</resources>
